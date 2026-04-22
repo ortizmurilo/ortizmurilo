@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Murilo 👋
 
-<!--
-**ortizmurilo/ortizmurilo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (PUCPR)  
+💻 Interesse em Desenvolvimento de Software  
+📍 Colombo - PR 
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
+- Python
+- Lógica de Programação
+- Git e GitHub
+- Estruturas de Dados (básico)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projetos em destaque
+- Gerenciador de Projetos com JSON
+- Calculadora em Python
+
+## 📫 Contato
+- LinkedIn: https://www.linkedin.com/in/murilo-ortiz-7548572a3/
+- Telefone : (41) 99842-5612
+- Email: muriloortizv10@gmail.com
