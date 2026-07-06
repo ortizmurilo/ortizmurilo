@@ -9,10 +9,13 @@
 - Lógica de Programação
 - Git e GitHub
 - Estruturas de Dados (básico)
+- Java
+- Programação Orientada à objetos (POO)
 
 ## 📌 Projetos em destaque
 - Gerenciador de Projetos com JSON
 - Calculadora em Python
+- Simulador de financiamento em Java
 
 ## 📫 Contato
 - LinkedIn: https://www.linkedin.com/in/murilo-ortiz-7548572a3/
