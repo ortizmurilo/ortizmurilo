@@ -11,6 +11,7 @@
 - Estruturas de Dados (básico)
 - Java
 - Programação Orientada à objetos (POO)
+- Banco de Dados SQL (Em aprendizado)
 
 ## 📌 Projetos em destaque
 - Gerenciador de Projetos com JSON
